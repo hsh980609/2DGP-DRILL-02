@@ -1,5 +1,5 @@
-import math
 from pico2d import *
+import math
 
 open_canvas()
 grass = load_image("grass.png")
@@ -62,6 +62,5 @@ while True:
         character.draw_now(x, y)
         y = y - 2
         delay(0.01)
-
 
 close_canvas()
